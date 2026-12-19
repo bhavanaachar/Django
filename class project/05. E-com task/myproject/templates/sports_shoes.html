@@ -1,0 +1,49 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sports Shoes Collection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>SPORTS SHOES COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>Running Shoes</h2>
+            <img src="{% static 'images/runningshoes.png' %}" alt="Running Shoes">
+            <h3>Lightweight Running Shoes</h3>
+            <p>Price: ₹1499</p>
+            <p>Comfortable shoes for running and jogging.</p>
+        </div>
+
+        <div class="product">
+            <h2>Training Shoes</h2>
+            <img src="{% static 'images/trainingshoes.png' %}" alt="Training Shoes">
+            <h3>Fitness Training Shoes</h3>
+            <p>Price: ₹1799</p>
+            <p>Designed for gym and fitness activities.</p>
+        </div>
+
+        <div class="product">
+            <h2>Walking Shoes</h2>
+            <img src="{% static 'images/walkingshoes.png' %}" alt="Walking Shoes">
+            <h3>Comfort Walking Shoes</h3>
+            <p>Price: ₹1299</p>
+            <p>Soft and comfortable shoes for daily walks.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+
+</center>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kids Collection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>KIDS COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>Shirts</h2>
+            <img src="{% static 'images/kidsshirt.png' %}" alt="Kids Shirt">
+            <h3>Kids Casual Shirt</h3>
+            <p>Price: ₹499</p>
+            <p>Comfortable shirt for kids.</p>
+        </div>
+
+        <div class="product">
+            <h2>T-Shirts</h2>
+            <img src="{% static 'images/kidstshirt.png' %}" alt="Kids T-Shirt">
+            <h3>Printed T-Shirt</h3>
+            <p>Price: ₹399</p>
+            <p>Colorful and stylish everyday wear.</p>
+        </div>
+
+        <div class="product">
+            <h2>Frocks</h2>
+            <img src="{% static 'images/frock.png' %}" alt="Kids Frock">
+            <h3>Party Wear Frock</h3>
+            <p>Price: ₹799</p>
+            <p>Beautiful frock for special occasions.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+
+</center>
+
+</body>
+</html>

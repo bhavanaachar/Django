@@ -1,0 +1,49 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medicines Collection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>MEDICINES COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>Paracetamol</h2>
+            <img src="{% static 'images/paracetamol.png' %}" alt="Paracetamol">
+            <h3>Paracetamol Tablets</h3>
+            <p>Price: ₹30</p>
+            <p>Commonly used to relieve pain and fever.</p>
+        </div>
+
+        <div class="product">
+            <h2>Cough Syrup</h2>
+            <img src="{% static 'images/coughsyrup.png' %}" alt="Cough Syrup">
+            <h3>Cough Relief Syrup</h3>
+            <p>Price: ₹120</p>
+            <p>Medicine for cough relief.</p>
+        </div>
+
+        <div class="product">
+            <h2>Vitamin Tablets</h2>
+            <img src="{% static 'images/vitamins.png' %}" alt="Vitamin Tablets">
+            <h3>Multivitamin Tablets</h3>
+            <p>Price: ₹150</p>
+            <p>Vitamin supplement for nutritional support.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+
+</center>
+
+</body>
+</html>

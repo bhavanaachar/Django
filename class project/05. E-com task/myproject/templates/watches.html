@@ -1,0 +1,49 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Watches Collection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>WATCHES COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>Analog Watch</h2>
+            <img src="{% static 'images/analogwatch.png' %}" alt="Analog Watch">
+            <h3>Classic Analog Watch</h3>
+            <p>Price: ₹999</p>
+            <p>Elegant watch for everyday wear.</p>
+        </div>
+
+        <div class="product">
+            <h2>Digital Watch</h2>
+            <img src="{% static 'images/digitalwatch.png' %}" alt="Digital Watch">
+            <h3>Sports Digital Watch</h3>
+            <p>Price: ₹799</p>
+            <p>Lightweight digital watch with sporty design.</p>
+        </div>
+
+        <div class="product">
+            <h2>Smart Watch</h2>
+            <img src="{% static 'images/smartwatch.png' %}" alt="Smart Watch">
+            <h3>Modern Smart Watch</h3>
+            <p>Price: ₹1999</p>
+            <p>Smart features with a stylish display.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+
+</center>
+
+</body>
+</html>

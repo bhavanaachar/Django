@@ -1,0 +1,49 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Laptops Collection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>LAPTOPS COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>HP Laptop</h2>
+            <img src="{% static 'images/hp.png' %}" alt="HP Laptop">
+            <h3>HP Pavilion Laptop</h3>
+            <p>Price: ₹55,999</p>
+            <p>Reliable laptop for work, study and daily use.</p>
+        </div>
+
+        <div class="product">
+            <h2>Dell Laptop</h2>
+            <img src="{% static 'images/dell.png' %}" alt="Dell Laptop">
+            <h3>Dell Inspiron Laptop</h3>
+            <p>Price: ₹59,999</p>
+            <p>Powerful laptop for productivity and multitasking.</p>
+        </div>
+
+        <div class="product">
+            <h2>Lenovo Laptop</h2>
+            <img src="{% static 'images/lenovo.png' %}" alt="Lenovo Laptop">
+            <h3>Lenovo IdeaPad Laptop</h3>
+            <p>Price: ₹49,999</p>
+            <p>Stylish laptop for students and professionals.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+
+</center>
+
+</body>
+</html>

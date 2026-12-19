@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce</title>
+</head>
+<body>
+
+<center>
+
+    <h1>WELCOME TO E-COMMERCE</h1>
+
+    <h2>Main Categories</h2>
+
+    {% for c in categories %}
+
+        <h3>
+            <a href="{% url 'category' c %}">
+                {{ c }}
+            </a>
+        </h3>
+
+    {% endfor %}
+
+</center>
+
+</body>
+</html>

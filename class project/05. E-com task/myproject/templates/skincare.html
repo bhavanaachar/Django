@@ -1,0 +1,50 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Skincare Collection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>SKINCARE COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>Face Wash</h2>
+            <img src="{% static 'images/facewash.png' %}" alt="Face Wash">
+            <h3>Gentle Face Wash</h3>
+            <p>Price: ₹299</p>
+            <p>Gentle cleansing for everyday use.</p>
+        </div>
+
+        <div class="product">
+            <h2>Moisturizer</h2>
+            <img src="{% static 'images/moisturizer.png' %}" alt="Moisturizer">
+            <h3>Hydrating Moisturizer</h3>
+            <p>Price: ₹499</p>
+            <p>Helps keep skin soft and hydrated.</p>
+        </div>
+
+        <div class="product">
+            <h2>Sunscreen</h2>
+            <img src="{% static 'images/sunscreen.png' %}" alt="Sunscreen">
+            <h3>SPF 50 Sunscreen</h3>
+            <p>Price: ₹399</p>
+            <p>Daily sun protection for your skin.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+
+</center>
+
+</body>
+</html>
+

@@ -1,0 +1,47 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mens Collection</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>MEN'S COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>Shirt</h2>
+            <img src="{% static 'images/shirt.png' %}" alt="Shirt">
+            <h3>Casual Cotton Shirt</h3>
+            <p>Price: ₹999</p>
+            <p>Comfortable cotton shirt for daily wear.</p>
+        </div>
+
+        <div class="product">
+            <h2>T-Shirt</h2>
+            <img src="{% static 'images/tshirt.png' %}" alt="T-Shirt">
+            <h3>Classic T-Shirt</h3>
+            <p>Price: ₹599</p>
+            <p>Stylish and comfortable everyday T-shirt.</p>
+        </div>
+
+        <div class="product">
+            <h2>Hoodie</h2>
+            <img src="{% static 'images/hoodie.png' %}" alt="Hoodie">
+            <h3>Casual Hoodie</h3>
+            <p>Price: ₹1299</p>
+            <p>Warm and stylish hoodie for casual wear.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+</center>
+
+</body>
+</html>

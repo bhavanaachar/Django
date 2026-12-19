@@ -1,0 +1,49 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mobiles Collection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>MOBILES COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>Samsung</h2>
+            <img src="{% static 'images/samsung.png' %}" alt="Samsung Mobile">
+            <h3>Samsung Galaxy Smartphone</h3>
+            <p>Price: ₹24,999</p>
+            <p>Smartphone with a stylish design and great display.</p>
+        </div>
+
+        <div class="product">
+            <h2>iPhone</h2>
+            <img src="{% static 'images/iphone.png' %}" alt="iPhone">
+            <h3>Apple iPhone</h3>
+            <p>Price: ₹59,999</p>
+            <p>Premium smartphone with advanced camera features.</p>
+        </div>
+
+        <div class="product">
+            <h2>OnePlus</h2>
+            <img src="{% static 'images/oneplus.png' %}" alt="OnePlus Mobile">
+            <h3>OnePlus Smartphone</h3>
+            <p>Price: ₹29,999</p>
+            <p>Powerful smartphone with smooth performance.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+
+</center>
+
+</body>
+</html>

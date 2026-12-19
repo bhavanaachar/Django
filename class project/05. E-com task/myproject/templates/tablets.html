@@ -1,0 +1,49 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tablets Collection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>TABLETS COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>Vitamin C</h2>
+            <img src="{% static 'images/vitaminc.png' %}" alt="Vitamin C">
+            <h3>Vitamin C Tablets</h3>
+            <p>Price: ₹120</p>
+            <p>Vitamin C supplement tablets.</p>
+        </div>
+
+        <div class="product">
+            <h2>Calcium</h2>
+            <img src="{% static 'images/calcium.png' %}" alt="Calcium">
+            <h3>Calcium Tablets</h3>
+            <p>Price: ₹180</p>
+            <p>Calcium supplement tablets.</p>
+        </div>
+
+        <div class="product">
+            <h2>Multivitamin</h2>
+            <img src="{% static 'images/multivitamin.png' %}" alt="Multivitamin">
+            <h3>Multivitamin Tablets</h3>
+            <p>Price: ₹250</p>
+            <p>Multivitamin supplement tablets.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+
+</center>
+
+</body>
+</html>

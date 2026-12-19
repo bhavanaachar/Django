@@ -1,0 +1,49 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Handbags Collection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>HANDBAGS COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>Tote Bag</h2>
+            <img src="{% static 'images/totebag.png' %}" alt="Tote Bag">
+            <h3>Classic Tote Bag</h3>
+            <p>Price: ₹899</p>
+            <p>Spacious and stylish bag for everyday use.</p>
+        </div>
+
+        <div class="product">
+            <h2>Sling Bag</h2>
+            <img src="{% static 'images/slingbag.png' %}" alt="Sling Bag">
+            <h3>Trendy Sling Bag</h3>
+            <p>Price: ₹699</p>
+            <p>Compact and fashionable bag for outings.</p>
+        </div>
+
+        <div class="product">
+            <h2>Shoulder Bag</h2>
+            <img src="{% static 'images/shoulderbag.png' %}" alt="Shoulder Bag">
+            <h3>Elegant Shoulder Bag</h3>
+            <p>Price: ₹1199</p>
+            <p>Elegant bag with a comfortable shoulder strap.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+
+</center>
+
+</body>
+</html>

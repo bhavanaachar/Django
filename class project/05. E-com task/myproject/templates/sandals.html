@@ -1,0 +1,49 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sandals Collection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>SANDALS COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>Flat Sandals</h2>
+            <img src="{% static 'images/flatsandals.png' %}" alt="Flat Sandals">
+            <h3>Comfortable Flat Sandals</h3>
+            <p>Price: ₹599</p>
+            <p>Lightweight sandals for everyday wear.</p>
+        </div>
+
+        <div class="product">
+            <h2>Heeled Sandals</h2>
+            <img src="{% static 'images/heelsandals.png' %}" alt="Heeled Sandals">
+            <h3>Stylish Heeled Sandals</h3>
+            <p>Price: ₹999</p>
+            <p>Elegant sandals for parties and occasions.</p>
+        </div>
+
+        <div class="product">
+            <h2>Casual Sandals</h2>
+            <img src="{% static 'images/casualsandals.png' %}" alt="Casual Sandals">
+            <h3>Daily Wear Sandals</h3>
+            <p>Price: ₹699</p>
+            <p>Simple and comfortable sandals for daily use.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+
+</center>
+
+</body>
+</html>

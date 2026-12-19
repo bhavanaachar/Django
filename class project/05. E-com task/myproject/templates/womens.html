@@ -1,0 +1,49 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Womens Collection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>WOMEN'S COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>Kurtis</h2>
+            <img src="{% static 'images/kurti.png' %}" alt="Kurti">
+            <h3>Traditional Kurti</h3>
+            <p>Price: ₹899</p>
+            <p>Comfortable and elegant traditional wear.</p>
+        </div>
+
+        <div class="product">
+            <h2>Tops</h2>
+            <img src="{% static 'images/top.png' %}" alt="Top">
+            <h3>Casual Top</h3>
+            <p>Price: ₹599</p>
+            <p>Stylish top for everyday use.</p>
+        </div>
+
+        <div class="product">
+            <h2>Dresses</h2>
+            <img src="{% static 'images/dress.png' %}" alt="Dress">
+            <h3>Floral Dress</h3>
+            <p>Price: ₹1299</p>
+            <p>Beautiful floral dress for casual outings.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+
+</center>
+
+</body>
+</html>

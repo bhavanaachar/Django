@@ -1,0 +1,50 @@
+
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shoes Collection</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<center>
+    <h1>SHOES COLLECTION</h1>
+
+    <div class="products">
+
+        <div class="product">
+            <h2>Casual Shoes</h2>
+            <img src="{% static 'images/casualshoes.png' %}" alt="Casual Shoes">
+            <h3>Casual Sneakers</h3>
+            <p>Price: ₹1299</p>
+            <p>Comfortable shoes for everyday use.</p>
+        </div>
+
+        <div class="product">
+            <h2>Sports Shoes</h2>
+            <img src="{% static 'images/sportsshoes.png' %}" alt="Sports Shoes">
+            <h3>Running Shoes</h3>
+            <p>Price: ₹1599</p>
+            <p>Lightweight shoes for sports and running.</p>
+        </div>
+
+        <div class="product">
+            <h2>Formal Shoes</h2>
+            <img src="{% static 'images/formalshoes.png' %}" alt="Formal Shoes">
+            <h3>Classic Formal Shoes</h3>
+            <p>Price: ₹1799</p>
+            <p>Elegant shoes for office and formal occasions.</p>
+        </div>
+
+    </div>
+
+    <a href="/">Home</a>
+
+</center>
+
+</body>
+</html>

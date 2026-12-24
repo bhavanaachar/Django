@@ -4,6 +4,8 @@
 
 <h1>Home page</h1>
 
+<!-- <h1>main is inherited</h1> -->
+
 <a href="{% url 't1' %}">Go to t1</a>
 
 <a href="{% url 't2' %}">Go to t2</a>
@@ -11,5 +13,12 @@
 <a href="{% url 'a1' %}">Go to a1</a>
 
 <a href="{% url 'a2' %}">Go to a2</a>
+
+
+{% endblock %}
+
+{% block b3 %}
+
+    <h1>This is block b2</h1>
 
 {% endblock %}

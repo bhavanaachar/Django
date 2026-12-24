@@ -1,0 +1,10 @@
+{% extends 'main.html' %}
+
+{% block b1 %}
+<h1>default page(child)</h1>
+<a href="{% url 'app1' 't1' %}">t1
+<a href="{% url 'app2' 'a1' %}">a1</a>
+<a href="{% url 'app2' 'a2' %}">a2</a>
+{% endblock %}
+
+

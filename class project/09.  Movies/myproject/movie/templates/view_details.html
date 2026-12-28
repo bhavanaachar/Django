@@ -1,0 +1,39 @@
+
+{% extends 'main.html' %}
+{% load static %}
+
+{% block b1 %}
+
+<center>
+
+    {% if movies %}
+
+        <h1>Movie Details</h1>
+
+        <img src="{% static movies.image %}" width="300">
+
+        <h2>{{ movies.name }}</h2>
+
+        <h3>Genre: {{ movies.genre }}</h3>
+
+        <h3>Language: {{ movies.language }}</h3>
+
+        <h3>Rating: {{ movies.rating }}</h3>
+
+        <h3>Release: {{ movies.release }}</h3>
+
+        <br>
+
+        <a href="{% url 'all_movies' %}">
+            Back to Movies
+        </a>
+
+    {% else %}
+
+        <h2>Movie Not Found!</h2>
+
+    {% endif %}
+
+</center>
+
+{% endblock %}

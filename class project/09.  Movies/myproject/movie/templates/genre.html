@@ -1,0 +1,37 @@
+
+{% extends 'main.html' %}
+{% load static %}
+
+{% block b1 %}
+
+<h1>{{ g }} Movies</h1>
+
+<div class="movie-container">
+
+    {% for i in movies %}
+
+    <div class="movie-card">
+
+        <img src="{% static i.image %}" alt="{{ i.name }}">
+
+        <h2>{{ i.name }}</h2>
+
+        <p>Genre: {{ i.genre }}</p>
+
+        <p>Rating: {{ i.rating }}</p>
+
+        <a href="{% url 'movie_details' i.name %}">
+            View Details
+        </a>
+
+    </div>
+
+    {% empty %}
+
+    <h2>No Movies Found!</h2>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}

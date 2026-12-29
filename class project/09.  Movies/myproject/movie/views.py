@@ -29,8 +29,8 @@ movie_data = [
         'image': 'images/kgf.png',
         'genre': 'Action',
         'language': 'Kannada',
-        'rating': 'yet to shoot!',
-        'release': 'yet to shoot',
+        'rating': '9.2',
+        'release': 2025,
         'top': True
     },
 
@@ -88,8 +88,51 @@ movie_data = [
         'rating': 9.5,
         'release': 2026,
         'top': True
-    }
-    
+    },
+
+    {
+        'id': 9,
+        'name': 'Su from So',
+        'image': 'images/su.png',
+        'genre': 'Comedy',
+        'language': 'Kannada',
+        'rating': 9.5,
+        'release': 2025,
+        'top': True
+    },
+
+    {
+        'id': 10,
+        'name': 'Finding Emily',
+        'image': 'images/fe.png',
+        'genre': 'Comedy',
+        'language': 'English',
+        'rating': 6.8,
+        'release': 2026,
+        'top': False
+    },
+
+    {
+        'id': 11,
+        'name': 'The Conjuring',
+        'image': 'images/c.png',
+        'genre': 'Horror',
+        'language': 'English',
+        'rating': 7.5,
+        'release': 2013,
+        'top': True
+    },
+
+    {
+        'id': 12,
+        'name': 'Hail Mary',
+        'image': 'images/hm.png',
+        'genre': 'Sci-fi',
+        'language': 'English',
+        'rating': 8.2,
+        'release': 2026,
+        'top': True
+    }  
 ]
 
 
@@ -139,3 +182,9 @@ def movie_details(request, name):
     return render(request, 'view_details.html', {
         'movies': movie[0]
     })
+
+# Display About page
+
+def about(request):
+
+     return render(request, 'about.html')

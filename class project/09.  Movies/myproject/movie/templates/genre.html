@@ -1,5 +1,5 @@
-
 {% extends 'main.html' %}
+
 {% load static %}
 
 {% block b1 %}
@@ -20,9 +20,7 @@
 
         <p>Rating: {{ i.rating }}</p>
 
-        <a href="{% url 'movie_details' i.name %}">
-            View Details
-        </a>
+        <a href="{% url 'movie_details' i.name %}">View Details </a>
 
     </div>
 

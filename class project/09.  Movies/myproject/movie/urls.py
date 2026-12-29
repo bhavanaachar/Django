@@ -12,4 +12,6 @@ urlpatterns = [
 
     path('movie/<str:name>/', views.movie_details, name='movie_details'),
 
+    path('about/', views.about, name='about'),
+
 ]

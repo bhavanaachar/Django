@@ -1,0 +1,1 @@
+This folder is reserved for the virtual environment. Create it from the parent folder with: py -m venv myenv

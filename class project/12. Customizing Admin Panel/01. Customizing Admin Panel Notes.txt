@@ -1,0 +1,20 @@
+DJANGO – CUSTOMIZING THE ADMIN PANEL
+
+The admin customization is in myproject/base/admin.py.
+
+A custom class is created by inheriting from admin.ModelAdmin.
+
+Attributes:
+- list_display: displays selected model fields in the records list.
+- search_fields: adds a search box for selected fields.
+- list_filter: adds filter options.
+- list_per_page: controls the number of records per page.
+- ordering: sorts records; ['name'] is ascending and ['-name'] is descending.
+- list_display_links: makes selected displayed fields clickable.
+- list_editable: allows selected fields to be edited on the list page.
+
+Important:
+A field in list_editable must be in list_display and cannot also be
+in list_display_links.
+
+The model is registered using @admin.register(Devices).
